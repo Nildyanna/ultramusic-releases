@@ -1,5 +1,239 @@
 # UltraMusic Changelog
 
+## v3.16.0
+- **Android: music keeps playing in the background.** The phone player now runs as a media playback service with a lasting notification, so Android no longer stops it after a while in the background.
+- **Android: headset, Bluetooth and lock-screen controls.** Play/pause, next, previous and seeking work from headphones, Bluetooth devices and the lock screen, which also shows the cover and a seek bar.
+- **Android: gapless playback and crossfade.** Tracks follow each other without a gap, and a crossfade of 2, 4 or 6 seconds can be set from the player's ⋮ menu, with the desktop's rules (no fade inside an album played in order, with a sleep timer or Repeat one).
+- **Android: volume leveling raises quiet tracks too.** Quiet tracks are now turned up as well as loud ones down, within the same +6 dB and peak limits as the desktop.
+- **Android: moods and smart playlists.** A Moods tab plays a mood or sets the moods of a track or album; smart playlists can be created and edited with the desktop's rules; the listening lists show plays, last played and skips.
+- **Android: tapping a notification opens the app.** Download, scan, Library Doctor and player notifications now bring the app to the front.
+- **Android: accent colour and compact rows.** Settings has the desktop's accent colours and Compact rows. Every screen follows the theme and accent, and rows grow with larger text so nothing is cut off.
+- **Android: the new-release check also runs while the app stays open.** It is checked every 10 minutes, as on the desktop, not only when the app starts or comes back.
+- **Library Doctor's Find duplicates ticks whole groups on Android.** As on the desktop, one tick per group moves all of its extra copies. The Doctor's confirmations carry the same Plex play-count warning as the desktop, and its check and fixes give counted notifications.
+- **Desktop Find duplicates warns about Plex and notifies.** Its confirmation now mentions that Plex may reset play counts, and moving the copies gives a notification when the window is in the background.
+
+## v3.15.1
+- **The Android app is built again.** The phone app's build broke when Google listed a pre-release of its Android build tools; it now uses only stable ones, so the APK with everything new in 3.15.0 (the music player, settings, Library Doctor and download queue) is attached to this release.
+
+## v3.15.0
+- **A music player on Android.** The phone app now has a Library button: browse artists, albums and tracks with covers, search, a play queue (Play next, Add to queue), shuffle, Repeat all / Repeat one, a sleep timer, volume leveling, lyrics (synced lines follow along), playlists with .m3u8 export and import, play counts with Most played / Recently played / Never played / Recently added, and Previous / Play / Next on the lock-screen notification. History's Open has a Play button. It uses the same library index, playlists and play history rules as the desktop. Android may stop playback after a long time in the background.
+- **Library stats.** A stats page shows artists, albums, tracks, size, formats, top artists, recently added albums and owned and skipped counts. Desktop and Android.
+- **Search your own library.** A "My library" search type finds artists, albums and tracks you already have.
+- **Back up and restore settings.** Settings can save UltraMusic's own settings and lists (never music) to one zip and restore them; the settings before a restore are kept. Desktop and Android.
+- **Player keyboard shortcuts and media keys.** Space, arrows and the keyboard's media keys control the desktop player.
+- **Playlists: .m3u8 export and import, reorder.** Playlists can be exported as .m3u8 and .m3u/.m3u8 files imported; tracks can be dragged or moved up and down.
+- **Play queue.** Play next and Add to queue on track rows, and a Queue panel in the player bar to reorder or remove what plays next.
+- **Download history.** "Recently added" lists every album downloaded, by day, with what each got; Open shows the folder. Desktop and Android.
+- **See and edit the download queue.** While a download runs, a Queue panel shows the albums still to come: remove one, move it to the front, or add more to the running download. Desktop and Android.
+- **Automatic new-release check: Off / Daily / Weekly.** What a check finds is kept until you look, and the New button shows how many. Desktop and Android.
+- **Notifications for long jobs.** When the window is in the background, a notification says when a download, scan, check or library change finishes or needs you (drive missing, disk full, throttled). Can be turned off in Settings. Desktop and Android.
+- **Download speed limit and download hours.** Settings can cap the download speed and keep downloads to set hours; outside them a download waits and carries on by itself.
+- **Lyrics in the player.** A Lyrics panel shows the track's lyrics and follows synced ones; missing lyrics can be fetched and saved into the file.
+- **Download discography.** An artist page can download its whole discography with filters (albums, Singles & EPs, live, compilations, what you don't have yet), straight away or added to the running download. Desktop and Android.
+- **Incomplete albums.** A report lists albums missing tracks, with one-click Fill gaps. Desktop and Android.
+- **Listening history.** Play counts, last played and skips are kept; Most played, Recently played, Never played and Recently added lists, and smart playlists can use play and skip rules.
+- **Library Doctor: Find duplicates.** Finds duplicate albums and tracks and lists them for review first; only the copies you tick are moved to a holding folder, and Undo puts them back. Desktop and Android. On Android the tidy holding folder is now inside the library, as on the desktop.
+- **Album covers in the lists and the player.** Covers from the library show in the library lists, the player and the download lists.
+- **Repeat and sleep timer.** The player has Off / Repeat all / Repeat one and a sleep timer (minutes, or end of track, album or queue) that fades out.
+- **Appearance.** Light, dark or follow-system theme and text size, plus accent colour and compact rows on the desktop. Desktop and Android.
+- **Volume leveling, gapless playback and crossfade.** The desktop player can level volume with ReplayGain (album or track), play albums without gaps, and crossfade between tracks. Android levels loud tracks down.
+- **Android keeps every saved setting.** The phone app forgot some settings on restart (the storage question came back); it now keeps them all.
+
+## v3.14.1
+- **A track the album page links to another track's video gets its own audio.** YouTube Music sometimes lists two tracks of an album with the same video (Wu-Tang Clan's "Protect Ya Neck (Shao Lin Version)" points at "Protect Ya Neck"), so the same audio arrived twice and the second track was refused as a duplicate on every run. Such tracks now use the album's own audio track with the same title and length. Desktop; Android with the next Android build.
+
+## v3.14.0
+- **Downloads wait for a library drive that has gone.** When the drive the library is on disappears (a Google Drive mount that stopped, a USB drive unplugged), downloads now pause with one message and carry on by themselves when it is back, instead of failing every track after 4 attempts with "cannot find the path specified". Stop gives up the wait. Desktop; Android with the next Android build.
+- **Skipped tracks can be cleared.** Each skipped track has its own Clear button, and "Clear all" now sits next to the Skipped tracks heading; it was at the very bottom, under every owned album. A cleared track is tried again by the next download.
+
+## v3.13.7
+- **Artists are matched to the YouTube Music page that has your albums.** When several pages share a name (three "Sade" pages, a "Bob Marley & The Wailers" page with no albums next to Bob Marley's), the scan took the first exact name even if it had none of your albums, and the new-release check then said "no releases found" every time. Both now compare the candidates with the album folders on disk and use the page that has them; your own saved answers are never overridden. Desktop; Android with the next Android build.
+
+## v3.13.6
+- **Albums with failed tracks are kept when you answer No to "Carry on with your last download?"** Only the unfinished queue is forgotten; the albums that had failed tracks stay under Retry failed and are offered again at the next start. Desktop; Android with the next Android build.
+
+## v3.13.5
+- **A failed song stays on Retry failed** when another song of the same album is downloaded later. Desktop; Android with the next Android build.
+- **The new-release check waits while its record is locked.** If another program had release_watch.json open, the check treated every artist as new to it and recorded their releases as already seen, so releases since the last check were never listed. It now says to try again in a moment. Desktop; Android with the next Android build.
+- **Owned albums aren't refilled while the owned list is locked.** An album is held for a retry instead. Desktop; Android with the next Android build.
+- **A repeated Doctor undo also restores the album's saved location.** Desktop; Android with the next Android build.
+
+## v3.13.4
+- **Linux: YouTube lookups work out of the box.** The .deb installed yt-dlp without its challenge solver, so lookups could fail with "Signature solving failed"; it now installs it and recommends Node.js or QuickJS, which yt-dlp needs. Linux only.
+- **Linux: the package asks for Python 3.10 or newer,** which the app needs; on an older Python it installed and then failed to set up. Linux only.
+- **Linux: the window matches its menu entry,** so the dock shows UltraMusic's icon and the launch spinner stops. Linux only.
+
+## v3.13.3
+- **Albums you already downloaded aren't offered again at the next start.** After a stopped download, downloading the rest again left the first download's copies in the queue, so the next start asked to carry on with albums already on disk. Desktop; Android with the next Android build.
+- **Closing the window stops the download.** The download carried on unseen while the app finished closing and could even start the next queued download, so it could overlap a new copy of the app and lose queue entries. Closing now stops it, and the album in progress and everything queued are offered at the next start. Desktop only.
+- **Retry failed keeps every album that failed this session.** A queued download that went well used to empty the Retry failed list. Desktop; Android with the next Android build.
+
+## v3.13.2
+- **The window opens and the library appears sooner.** The download engine now loads while the page does, instead of before the window was created, and the artist list is read in one listing: the window is usable about half a second sooner and the Library list about a second sooner. Desktop only.
+- **The first Artist search, and repeating one, are faster.** The search connection is set up while the app starts, and whether an artist has albums is remembered for 30 minutes. Desktop only.
+
+## v3.13.1
+- **Artist pages paint far faster on a cloud drive.** Working out which albums are in the library listed the artist folder again for every album; on the Google Drive library an artist with ~100 releases took 2-3 s each time a row was repainted, and up to 25 s the first time. It now takes a few hundredths of a second (a few seconds the first time), with the same results. Desktop; the shared album count is faster on Android too.
+- **Albums filed under another artist stay found after the Doctor merges duplicates.** The saved location now follows the copy that was kept (and goes back on undo), so a later scan doesn't download the album again. The library index also drops quarantined copies right away instead of at the next full refresh. Desktop; Android with the next Android build.
+
+## v3.13.0
+- **Duplicate albums never quarantine the only copy of a track.** A deluxe copy with a "(feat. …)" version, a bonus folder or files that couldn't be read was moved to quarantine as a duplicate, taking tracks you had nowhere else, and a later scan downloaded the album again. Such copies are now left alone and listed with the reason. Desktop; Android with the next Android build.
+- **An undo that stopped part-way can be finished.** Retrying it reported every already-restored file as "the original name is taken", so it never finished and older tidies could never be undone. Desktop; Android with the next Android build.
+- **The cookie setup window says Connected only when the helper works,** shows when the last cookies arrived, and says when they are days old. Desktop only.
+- **The cookie helper can be set up from a folder with accents or non-Latin letters in its name.** Desktop only.
+- **Android: the Owned albums list is grouped by artist with "Unmark all",** as on the desktop. Android with the next Android build.
+
+## v3.12.0
+- **Artists with only EPs are checked.** Library Scan, the new-release check and the artist page used only an artist's Albums, so an artist whose YouTube Music page has no albums (Ephixa, for example) showed as having nothing. They now use that artist's EPs; singles, 2-track EPs and remix EPs still stay out, and artists with albums are unchanged. Desktop; Android with the next Android build.
+- **Fresh cookies from the browser are no longer lost.** When a download or another program had the cookie file open at the moment the browser extension sent new cookies, the update was dropped ("Access is denied" in cookie_helper.log) and a copy of the cookies was left in the data folder each time. The helper now waits a moment and saves, and clears those leftover copies. Desktop only.
+- **The cookie helper is set up again after the app moves.** If UltraMusic was reinstalled to another folder, the browser started a helper that no longer existed and the setup window still said it was set up. The app now points it at the running copy when it starts. Desktop only.
+
+## v3.11.2
+- **A slow search no longer paints over what you opened next.** A late search answer could replace a newer search or the artist you had just clicked, and a failed search left "Searching…" on screen. Desktop only.
+- **Switching section during a download keeps the new section on screen.** Opening Scan Library, New releases, Doctor or Skipped while an artist's download ran had that artist's albums redrawn over it. Desktop only.
+- **Retry failed can't queue the same albums twice.** The button now turns off while the retry is requested. Desktop only.
+- **Android: the Library Doctor and moving the music folder wait for downloads.** Tidy, Duplicate albums, Shorten long paths, Undo and "Move my music here" could change files a download was still writing; they are now refused while a download, scan or check runs, as on the desktop. After the move, albums filed under another artist are still found. Android with the next Android build.
+
+## v3.11.1
+- **Age-restricted tracks are no longer skipped for good after a hiccup.** When a download needing your cookies hit a passing error (a busy server, a cut-off download), the retries ran without the cookies, failed at the age check and the track was put on the skipped list. Retries now keep the cookies, the "page needs to be reloaded" refusal is retried on purpose without them once, and a download cut off halfway starts afresh instead of failing with HTTP 416. Desktop; Android with the next Android build.
+- **Library Scan no longer hides albums behind a folder that only starts with the same letters.** Daryl Hall's 'D' counted as complete because of the folder 'Do It for Love'. A folder now has to match whole words. Desktop; Android with the next Android build.
+- **The new-release check doesn't offer albums you already have.** It now uses the same test as Library Scan: owned albums, albums filed under another artist (collaborations) and another release's folder are recognised. After an artist folder was matched to a different YouTube Music artist (Lukas Nelson once compared with Willie Nelson's page), the whole catalogue is no longer listed as new. Desktop; Android with the next Android build.
+
+## v3.11.0
+- **Doubtful matches in song-list and playlist imports are flagged.** Each imported line used to take YouTube Music's first result, which could be a cover, a karaoke version or another artist's song. The best of the top five results is now used, and a match that still looks wrong is listed unticked, with the reason and what it matched. Desktop; Android with the next Android build.
+- **Imported songs from singles download.** A song from a single, a short release or a remix or best-of album was silently dropped on the desktop. A song whose album lists another upload of it now gets that album's track instead of nothing. The old desktop window no longer crashes on a song with no album. Desktop; Android with the next Android build.
+- **A locked data file is no longer treated as damaged.** If antivirus or a sync program had a file open at startup (owned albums, skipped tracks, unticked artists, the download queue, settings, artist matches), the app could load the older backup or start empty and then save over the real file. It now waits, and never saves over a file it couldn't read. Desktop; Android with the next Android build.
+- **Two saves of the same file at once can't clash.** Desktop; Android with the next Android build.
+
+## v3.10.1
+- **Tracks that failed as "wrong length" now download.** On some albums YouTube Music links a track to its music video, a different cut from the album recording, so the download was rightly refused. The retry now takes the audio-only track from the album's own playlist, which has the right length. Tracks already on the skipped list from earlier runs need a Retry from Skipped Tracks. Desktop; Android with the next Android build.
+- **An album folder the drive can't open no longer fails the album every time.** A folder named on another computer with a character Windows doesn't allow ("Who Believes In Angels?") can show up on a cloud or network drive without being openable. Downloads no longer pick it; they use a normal folder instead. Desktop; Android with the next Android build.
+- **Playlists can't be wiped by a locked file.** If playlists.json couldn't be read at the moment of a change, every playlist was replaced by just that change. The change is now refused with a message instead. Adding a track while the library renamed tracks no longer undoes the rename. Desktop only.
+- **An open playlist's buttons keep working.** After adding a track to a playlist from the player bar, or after a library refresh, the open playlist's Play, ▶ and ✕ buttons acted on the list of playlists instead of its tracks. Shuffle now starts on a random track, and Play after a list ends starts it again from the top. Desktop only.
+- **Updates are safer.** The updater only installs an installer named for the release's version, so an older signed installer can't be slipped into a newer release. A failed hourly check no longer breaks the Install button. Albums saved just before an update are added to the library first. Desktop only.
+- **Settings survive a briefly locked config file.** A download that started while the settings file couldn't be read used the default settings (MP3 instead of FLAC, for example), and saving Settings then could overwrite your choices. The last good settings are now kept. Desktop only.
+- **Android: albums marked as owned are listed unticked with Unmark,** as on the desktop since 3.10.0. Android with the next Android build.
+
+## v3.10.0
+- **Albums marked as owned say so.** An album on your owned list is skipped by downloads even when tracks are missing, but its row only said "Partly in library", so Download seemed to do nothing ("Skipped — marked as owned" in the log). The row now says "Marked as owned" with an Unmark button, and downloading an owned album asks whether to unmark it and fetch the missing tracks. Desktop only.
+
+## v3.9.8
+- **The library index can't be replaced by a near-empty one.** If the index file was locked for a moment (antivirus, another program reading it) when a downloaded album was added, a mood was changed or the analyser added moods, the app read it as empty and saved over the whole library index with just those few tracks. It now waits and tries again; a refresh that finds the file damaged keeps it aside (library_index.json.damaged-<date>) and builds a new one. Desktop only.
+- **Opening UltraMusic just after closing it works.** While the closing copy finished adding the last saved albums to the library, a new launch quietly did nothing; it now waits for it and opens. Desktop only.
+- **Pause, Resume, Pause before a download starts leaves it paused,** as the button says. Desktop only.
+
+## v3.9.7
+- **A library refresh can't wipe the index if the file is briefly locked.** If the saved index couldn't be read at the moment a refresh saved (antivirus, another program reading it), artists the refresh hadn't reached yet could be dropped, and the cut-down index counted as up to date. It is now read again, and nothing is dropped when it can't be read. Desktop only.
+- **Albums saved just before closing the app reach the library.** Albums waiting to be added to the library index are added when the window closes. Desktop only.
+- **A failed song keeps its retry place in the web app too.** The 3.9.6 fix now also covers songs downloaded through the normal queue. Desktop; Android with the next Android build.
+- **Albums the app skips on purpose aren't offered as Retry failed.** A Various Artists compilation or a single that isn't an album is no longer kept for a retry that can never succeed. Desktop; Android with the next Android build.
+- **An artist-name answer given after the scan stopped waiting isn't silently lost.** The question closes when the scan stops waiting (after 15 minutes, or on Stop), and a late answer says to scan again. Desktop; Android with the next Android build.
+- **Resume pressed just as a download starts is kept.** Desktop only.
+
+## v3.9.6
+- **Downloads no longer rewrite the whole library index for every album.** Saved albums are now added to the index in batches (after a pause in downloading, at most once a minute, and when the queue ends), only changed files are read, and an album that was already complete changes nothing. A long resume of mostly complete albums used to read and write the 50 MB index hundreds of times. Desktop only.
+- **A library refresh during a download no longer brings back deleted tracks.** A track upgraded in place while a refresh ran could be listed twice, once pointing at the old, deleted file. Desktop only.
+- **A failed song keeps its retry place when another song of its album downloads.** Desktop; Android with the next Android build.
+- **Searching and browsing work while a download is paused or stopping.** Pause and Stop now only hold the downloads themselves; searches, album lists, imports and the new-release check used to wait until Resume. Desktop and Android engine; Android with the next Android build.
+- **Android: one long job at a time.** Scan, Retag and the new-release check wait for a running download instead of undoing its Stop, can't be started twice, and Stop stays available while anything still runs. Android with the next Android build.
+- **Android: the weekly new-release check keeps what it found.** "Later" keeps the new releases for the New button instead of losing them, and they no longer replace a list you are working on. Android with the next Android build.
+- **Android: late results don't replace the screen you moved to,** and a download started from a new search can no longer be filed under the artist you were browsing before. Doctor buttons keep working after a confirmation is dismissed, single-album downloads get Retry failed too, and returning to the app no longer resets a running download's status. Android with the next Android build.
+- **Stop works while a download waits for a retag or doctor change.** Pressing Stop then cancelled the retag instead and the download started anyway; now the download doesn't start, the retag carries on, and a Pause pressed while waiting is kept. Desktop only.
+- **A damaged settings file no longer blocks saving settings.** It is kept as ultramusic_config.json.corrupt-<date> and replaced, keeping the library folder when the app knows it. Desktop only.
+- **A scan can't get stuck as "already running".** Waiting for your answer about artist names now ends on Stop or after 15 minutes (those artists are asked about again next scan). Desktop; Android with the next Android build.
+
+## v3.9.5
+- **Scan and New releases work after a stopped download.** After you pressed Stop (or a throttle or a full disk stopped a download), a library scan quit at the first artist and said "Nothing missing", and New releases found nothing. They now start fresh, wait while a download runs, and say so when a scan was stopped. Desktop only.
+- **The "in library" labels follow a download again.** A clash between two parts of the page stopped the album labels and ticks from updating track by track. Desktop only.
+- **A slow artist no longer takes over the page.** Opening an artist and then going to the Doctor, Import, Search, a scan or a playlist before its albums arrived used to replace that view with the artist's albums. Desktop only.
+- **Scans, retags and doctor changes can't run twice at once.** A second Scan or New releases waits for the first, and Retag and the doctor's Apply and Undo refuse while another of them runs; their buttons stay off until it finishes, and downloads wait until all of them are done. Desktop only.
+
+## v3.9.4
+- **Saving the library index no longer fails while it is being read.** With 3.9.3 each downloaded album is added to the library index at once, and Windows refuses to replace a file that the app is reading at that moment, so albums could log "Couldn't add … to the library index: PermissionError". The save now waits a moment and tries again, and the app no longer re-reads the whole index just to show when it was updated. Playlists and settings are saved the same way. Desktop only.
+- **Albums with failed tracks are offered again after a restart.** The Retry failed list was only kept while the app was open; albums that finished with failed tracks are now saved with the unfinished queue, so the next start offers them too, and only their missing tracks are downloaded. Desktop; Android with the next Android build.
+
+## v3.9.3
+- **New downloads show up in the library right away.** When a download finishes, just the saved albums are added to the library index, so the player, smart playlists and mood filters have them straight away instead of up to a day later. Desktop only.
+- **Cookies from the browser extension are used without a restart.** When the app started without a cookie file, cookies the extension sent later were ignored until the app was restarted; they are now used from the next download. Desktop only.
+- **Mood edits are no longer lost during a library refresh.** A refresh that was running while you changed moods, or while new moods were added, could overwrite them. Desktop only.
+- **Clearing a track's moods sticks.** Moods you removed no longer come back on the next library refresh. Desktop only.
+- **Resuming a stopped download keeps your choices.** After Stop, a close or a crash, resuming re-downloaded whole albums: single songs became their full albums and unticked tracks came back. The songs and tracks you picked are now what resumes. Desktop only.
+- **Settings are saved safely.** The settings file is written in one step, and a settings file that can't be read is no longer saved over (which could lose the library folder). A momentary read failure no longer switches the library to the Music folder. Desktop only.
+- **A download waits while the library doctor is changing folders.** Starting a download during a Tidy, Duplicates, Undo or Retag used to run both at once; the download now starts when the doctor is done. Desktop only.
+- **Streamed tracks keep playing after a few hours.** YouTube's stream links expire; the player now looks a track up again when its link is old or stops working, instead of skipping it. Desktop only.
+- **The library doctor can no longer half-move a folder.** A folder with a file open (by the player, Plex or antivirus) used to be copied to the quarantine and then partly deleted, with nothing for Undo to restore. Folders are now only renamed; one that can't be is left as it was and reported, and every change is in the undo record before it happens. A duplicate folder is kept when moving its extra tracks into the other copy fails. Desktop; Android with the next Android build.
+- **The library doctor leaves its own quarantine alone.** It no longer reports files in `_tidy_quarantine` as stray, moves them again, or renames them. Desktop; Android with the next Android build.
+- **Live albums are no longer called duplicates of the studio album.** "Album (Live from the World Tour)" or "Album (Live) (Deluxe Edition)" stay separate from "Album"; deluxe and plain editions are still grouped. Desktop; Android with the next Android build.
+- **Undo can go back more than one tidy.** Once the newest Tidy, Duplicates or Shorten change is fully undone, Undo offers the one before it; before, only the newest could ever be undone. Desktop; Android with the next Android build.
+- **Only one UltraMusic window at a time.** Opening the app again brings the open window to the front instead of starting a second copy over the same downloads, and the installer can now see a running UltraMusic and ask to close it. Desktop only.
+- **Renamed or upgraded tracks keep their moods and playlist places.** When a track's file is renamed (a Tidy rename, Shorten long paths, a duplicates merge) or upgraded to another format, it now stays in your manual playlists and keeps the moods you set, instead of silently dropping out. Desktop only.
+- **A throttled song-list or playlist import says so.** Lookups YouTube Music refused for a moment are tried again after a pause, and any still refused are listed as "lookup failed, try again later" instead of "not found" or "no album found". Desktop; Android with the next Android build.
+- **ffmpeg is found where the installer finds it.** The app now looks for ffmpeg in the same places as before the new window (C:\ffmpeg\bin, WinGet, Chocolatey, Scoop, and the PATH as Windows has it now), instead of failing every track; if it really is missing, the app says so at startup. Desktop only.
+- **"Stop after N GB" works again.** Downloads now count the space they use, so the limit stops the batch; a full disk stops it at once instead of retrying each track. Desktop only.
+- **No more false "Couldn't save the cover art" warnings.** Two tracks of one album finishing at once no longer race to write the cover. Desktop; Android with the next Android build.
+- **Long tracks are no longer cut off while converting.** The safety stop for a stuck conversion used to end every conversion the app was running (and the check of a finished track, which then threw a good download away), after a fixed 2.5 minutes. It now stops only the stuck track's own conversion, and long tracks get as long as they last. Desktop and Android engine; Android with the next Android build.
+- **One refused video no longer pauses an overnight download.** A single "HTTP 403" is now retried for that track alone; only several different videos refused in a short time count as throttling. If the throttling question goes unanswered for 15 minutes, downloads carry on (the pause was the cool-down). Desktop; Android with the next Android build.
+- **A track whose download failed can't be saved half-finished.** The partial file a failed download leaves is deleted, so it is never checked and kept as if it were complete. Desktop; Android with the next Android build.
+
+## v3.9.2
+- **Artist search is faster.** The check that hides channels with no albums now asks about every result at once instead of one after another. Desktop only.
+- **Mood tagging stays quiet on PCs without the mood analyser.** It checks once whether the analyser is installed; without it, downloads no longer log "Mood tags skipped" for every album, and WSL is no longer started once per track. Desktop only.
+- **A stuck mood analyser no longer stops mood tagging.** A track that takes more than 5 minutes is skipped, and an analyser that keeps stopping leaves the rest of the album for later. Desktop only.
+- **Correction to v3.9.1:** the newer yt-dlp reaches Android with the next Android build; v3.9.1 shipped for desktop only.
+
+## v3.9.1
+- **YouTube downloads fail less often.** The downloader is updated to the newest yt-dlp, which fixes YouTube's "page needs to be reloaded" errors. Desktop and Android.
+
+## v3.9.0
+- **Mood tags for new albums.** Each album you download gets mood tags in the background, and the library fills them in. It needs the mood analyser (WSL); without it the moods are simply skipped and downloads are never slowed. Desktop only.
+- **Albums you already have under another spelling are recognised.** "Speak & Spell" and "Speak and Spell", or "ÅNOMÅLY" and "Anomaly", now count as the same album, so it is not downloaded a second time.
+
+## v3.8.1
+- **Artist search hides channels with no albums.** Searching for an artist no longer lists same-name YouTube Music channels that only have singles, which used to open to "No releases found". Desktop only.
+
+## v3.8.0
+- **Hidden artists leave the Artists list.** An artist hidden with Hide artist no longer appears in the left-hand list, not only in scans. Reset hidden brings them back. Desktop only.
+
+## v3.7.1
+- **Switching artists during downloads no longer brings back the previous artist's albums.** Each finished album used to redraw the list still on screen, which was the old artist's. Desktop only.
+
+## v3.7.0
+- **Owned albums grouped by artist.** The Skipped / Owned section lists owned albums under each artist, with an "Unmark all" button for that artist. The single-album "Unmark owned" buttons are still there. Desktop only.
+
+## v3.6.0
+- **The status line says what a download is waiting for.** During a YouTube Music back-off or a retry round it counts down ("Backing off after YouTube refused '…' · 42 s left") instead of showing a silent count. Desktop and Android share the same messages.
+- **Switching artists no longer shows the previous artist's albums.** A list that was still loading for the old artist can no longer overwrite the new one. Desktop only.
+- **Release rows line up.** Checkbox, cover, title, year, track count and buttons sit in fixed columns, and the Play buttons no longer shift on rows with "Partly in library". Desktop only.
+- **Track-count loading says what it's doing.** "Checking album 3 of 40" replaces "Fetching track counts". Desktop and Android.
+
+## v3.5.0
+- **The library opens without re-reading the drive.** An index updated in the last 24 hours is used as it is at startup, so the app no longer walks the whole library on every launch. The Refresh library button still does a full pass when you've added music. Progress now counts artist folders, not files. Desktop only.
+
+## v3.4.0
+- **Album and artist tags.** Album rows show the themes and moods the library has for that album, and the artist page shows the artist's. Clicking a tag makes a smart playlist of every library track with it (or opens it if it exists). Desktop only. The Android app doesn't have these yet, so the APK in this release doesn't include them.
+
+## v3.3.0
+- **Theme tags.** Tracks can carry a theme, starting with christmas. A track is tagged when its album title has a seasonal word ("Classic Christmas") or when Last.fm's tags for the album say so. Smart playlists gain a Theme rule, and track rows show theme chips. Desktop only. The Android app doesn't have themes yet, so the APK in this release doesn't include them.
+
+## v3.2.1
+- **Artist folders ignore accents.** A new album now joins the artist's existing folder even when the accents differ (for example "Édith Piaf" and "Edith Piaf", or "Jóhann Jóhannsson" and "Johann Johannsson"), instead of starting a second folder. Names in other scripts are unaffected.
+
+## v3.2.0
+- **A music player in the app.** Play, pause, next, previous, shuffle, seek and volume, with the bottom bar showing what's playing. Albums, artists and tracks in search results play from your library when they're there, and stream from YouTube when they're not. Desktop only.
+- **Playlists, manual and smart.** A manual playlist holds the tracks you add in the order you add them. A smart playlist fills itself from rules on artist, album, title, genre, mood, year, decade or when a track was added, and updates when new music is indexed. Desktop only.
+- **Moods.** A mood list from Plex's vocabulary, with play-by-mood and per-track moods. Moods can be set for a track or for a whole album folder, and typing completes from the list. Plex's sonic-analysis moods can be copied into the library with `tools\import_plex_moods.py`. Desktop only.
+- **A library index.** The library is indexed once and kept up to date, so the player and smart playlists don't walk the network drive each time. Desktop only.
+
+## v3.1.2
+- **An artist page the app can't read says so.** Instead of "Couldn't load releases: KeyError", the app explains that YouTube Music's page for the artist uses a layout it can't read yet. Desktop only.
+
+## v3.1.1
+- **The status line is shorter and says when it's waiting on YouTube Music.** It fits without scrolling, and a stall names its cause. Desktop only.
+
+## v3.1.0
+- **The app tells you about a new version while it's open.** The update check runs again every hour, not only at launch, so a release that comes out later shows its banner without a restart. Desktop only.
+- **Fewer empty YouTube Music replies, and a shorter log.** Lookups are spaced at least half a second apart, which keeps most of YouTube Music's refused bursts from happening. A retry is logged once a minute; the ones in between are counted and reported when YouTube Music answers again. Desktop and Android.
+
 ## v3.0.9
 - **An edition without its name in the folder is not downloaded twice.** "The Rising Tied (Deluxe Edition)" with 19 tracks already in "The Rising Tied" now downloads only the missing track, not all 20 again. Desktop and Android.
 
