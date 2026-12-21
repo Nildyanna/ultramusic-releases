@@ -1,5 +1,9 @@
 # UltraMusic Changelog
 
+## v3.16.1
+- **The Windows app opens again.** Since 3.15.0 the window could show "File not found" (ERR_FILE_NOT_FOUND) instead of the app: the saved theme was added to the page's address in a way Windows took for part of the file name. If your UltraMusic shows that page, install this version by hand, because the app's own updater cannot be reached from it.
+- **Answering No to "Carry on with your last download?" now clears the list.** Albums with failed tracks used to be kept, so an album with a track that can never be downloaded was offered again at every start. No (Forget it on Android) now forgets every album listed. Desktop and Android.
+
 ## v3.16.0
 - **Android: music keeps playing in the background.** The phone player now runs as a media playback service with a lasting notification, so Android no longer stops it after a while in the background.
 - **Android: headset, Bluetooth and lock-screen controls.** Play/pause, next, previous and seeking work from headphones, Bluetooth devices and the lock screen, which also shows the cover and a seek bar.
