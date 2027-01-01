@@ -1,5 +1,14 @@
 # UltraMusic Changelog
 
+## v3.17.2
+- **New releases shows what earlier checks found.** Opening New releases soon after starting the app ran a new check instead of showing the releases the automatic check had found (the 118 on the button): they were recorded as seen, so the check said "No new releases". The page now always shows what is waiting, and a manual check shows it with its own results.
+- **Releases kept by older versions get the new filters.** Releases an automatic check found before 3.17.1 and nobody has opened yet lose the old catalogue additions and the repeats as soon as they are read, and the next check judges the rest against MusicBrainz and flags likely unofficial uploads, as it does for new ones. Desktop and Android.
+
+## v3.17.1
+- **Listening lists show their real size.** Never played and Recently added showed 500 and 200 in the sidebar, the most each list shows, not how many tracks they have. The sidebar now gives the real number, and the list says when it shows only the first ones. Desktop and Android.
+- **Recently added is when a track came into the library.** It used the file's modified time, which changes every time tags are rewritten (moods, lyrics, volume leveling), so a retagged album jumped to the top. The library index now keeps the date it first saw each file; a renamed or converted file keeps its date. Dates already changed by earlier rewrites can't be recovered. Desktop and Android.
+- **Android: ticking an artist ticks its flagged releases too.** Releases flagged as likely unofficial uploads start unticked, but ticking the whole artist now includes them, whether its list is open or closed.
+
 ## v3.17.0
 - **New releases are checked against MusicBrainz.** Before a release is listed as new, the check looks it up on MusicBrainz, the open music database: bootlegs, compilations and live albums are left out (the check's summary says how many), and a release MusicBrainz doesn't know yet is marked "not on MusicBrainz yet" and looked at again at the next check. If MusicBrainz can't be reached nothing is left out. Can be turned off in Settings. Desktop and Android.
 - **Likely fake uploads are flagged.** Releases MusicBrainz doesn't know that appear under a long-dead artist (16 made-up "2026" Chopin albums such as "Waltz in the Winter Conservatory"), or four or more at once from one artist, are marked "looks like an unofficial upload" and not ticked for download. Desktop and Android.
