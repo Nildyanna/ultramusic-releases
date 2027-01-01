@@ -1,5 +1,8 @@
 # UltraMusic Changelog
 
+## v3.17.4
+- **Recently added is the last 30 days.** The Recently added list and its count in the sidebar covered every track in the library (164,465); they now show what came into the library in the last 30 days, newest first. Desktop and Android.
+
 ## v3.17.3
 - **Releases found before the MusicBrainz check are judged before they are shown.** Releases an automatic check found with 3.17.0 or older (such as 16 made-up Frédéric Chopin uploads) were shown unjudged and ticked when New releases was opened. They are now checked against MusicBrainz first, about a second each, so likely unofficial uploads arrive flagged and unticked, and bootlegs, compilations and live albums are left out. Desktop and Android.
 
