@@ -1,5 +1,9 @@
 # UltraMusic Changelog
 
+## v3.16.2
+- **The new-release check no longer fails on a page YouTube Music sends oddly.** Now and then YouTube Music answers an artist page in a layout the app can't read, or without its albums (Foreigner, Pink Lint, Teddybears and Filter on Dec 31); the same pages read fine minutes later. The check now asks again, then finds the albums by searching, and never records an empty answer as what was seen. An artist with only singles on YouTube Music is mentioned as a note instead of an error. Desktop and Android.
+- **The new-release check lists only new releases.** Older releases YouTube Music only now lists (48 Charlie Parker compilations from 2012-2014, 1970 Elvis Presley reissues) are recorded as seen without being listed: a release counts as new when it came out in the year before the last check or later. A release found under two folders of the same artist ("Frank Sinatra" and "Frank Sinatra, Gene Kelly, Jule Styne") is listed once. Desktop and Android.
+
 ## v3.16.1
 - **The Windows app opens again.** Since 3.15.0 the window could show "File not found" (ERR_FILE_NOT_FOUND) instead of the app: the saved theme was added to the page's address in a way Windows took for part of the file name. If your UltraMusic shows that page, install this version by hand, because the app's own updater cannot be reached from it.
 - **Answering No to "Carry on with your last download?" now clears the list.** Albums with failed tracks used to be kept, so an album with a track that can never be downloaded was offered again at every start. No (Forget it on Android) now forgets every album listed. Desktop and Android.
