@@ -1,5 +1,9 @@
 # UltraMusic Changelog
 
+## v3.17.0
+- **New releases are checked against MusicBrainz.** Before a release is listed as new, the check looks it up on MusicBrainz, the open music database: bootlegs, compilations and live albums are left out (the check's summary says how many), and a release MusicBrainz doesn't know yet is marked "not on MusicBrainz yet" and looked at again at the next check. If MusicBrainz can't be reached nothing is left out. Can be turned off in Settings. Desktop and Android.
+- **Likely fake uploads are flagged.** Releases MusicBrainz doesn't know that appear under a long-dead artist (16 made-up "2026" Chopin albums such as "Waltz in the Winter Conservatory"), or four or more at once from one artist, are marked "looks like an unofficial upload" and not ticked for download. Desktop and Android.
+
 ## v3.16.2
 - **The new-release check no longer fails on a page YouTube Music sends oddly.** Now and then YouTube Music answers an artist page in a layout the app can't read, or without its albums (Foreigner, Pink Lint, Teddybears and Filter on Dec 31); the same pages read fine minutes later. The check now asks again, then finds the albums by searching, and never records an empty answer as what was seen. An artist with only singles on YouTube Music is mentioned as a note instead of an error. Desktop and Android.
 - **The new-release check lists only new releases.** Older releases YouTube Music only now lists (48 Charlie Parker compilations from 2012-2014, 1970 Elvis Presley reissues) are recorded as seen without being listed: a release counts as new when it came out in the year before the last check or later. A release found under two folders of the same artist ("Frank Sinatra" and "Frank Sinatra, Gene Kelly, Jule Styne") is listed once. Desktop and Android.
