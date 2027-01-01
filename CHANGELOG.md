@@ -1,5 +1,8 @@
 # UltraMusic Changelog
 
+## v3.17.3
+- **Releases found before the MusicBrainz check are judged before they are shown.** Releases an automatic check found with 3.17.0 or older (such as 16 made-up Frédéric Chopin uploads) were shown unjudged and ticked when New releases was opened. They are now checked against MusicBrainz first, about a second each, so likely unofficial uploads arrive flagged and unticked, and bootlegs, compilations and live albums are left out. Desktop and Android.
+
 ## v3.17.2
 - **New releases shows what earlier checks found.** Opening New releases soon after starting the app ran a new check instead of showing the releases the automatic check had found (the 118 on the button): they were recorded as seen, so the check said "No new releases". The page now always shows what is waiting, and a manual check shows it with its own results.
 - **Releases kept by older versions get the new filters.** Releases an automatic check found before 3.17.1 and nobody has opened yet lose the old catalogue additions and the repeats as soon as they are read, and the next check judges the rest against MusicBrainz and flags likely unofficial uploads, as it does for new ones. Desktop and Android.
