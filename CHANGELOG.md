@@ -1,5 +1,9 @@
 # UltraMusic Changelog
 
+## v3.17.5
+- **Made-up uploads are flagged even when MusicBrainz is busy.** When MusicBrainz answered "busy" during a check, releases it could not be asked about were listed ticked, so 11 made-up Frédéric Chopin uploads came through. Now 4 or more recent releases from one artist in one check, or releases dated long after the artist died, are flagged and unticked whether or not MusicBrainz answered. Desktop and Android.
+- **MusicBrainz requests name the project page.** MusicBrainz asks apps to say who they are; UltraMusic now sends its GitHub project page with each request (no e-mail), so it is less likely to be slowed down as an unknown app. Desktop and Android.
+
 ## v3.17.4
 - **Recently added is the last 30 days.** The Recently added list and its count in the sidebar covered every track in the library (164,465); they now show what came into the library in the last 30 days, newest first. Desktop and Android.
 
